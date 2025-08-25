@@ -1,0 +1,6 @@
+models
+*.txt
+*.csv
+datasets_classification
+*.png
+__pycache__
